@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Othmane 👋
 
-<!--
-**othmane-el-merouani/othmane-el-merouani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Full-Stack Web Developer based in Mohammedia, Morocco.
 
-Here are some ideas to get you started:
+**Stack:** Laravel · PHP · React · JavaScript · MySQL · Python · Tailwind CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [CRM Pro](https://github.com/othmane-el-merouani/crm-pro-laravel): multi-role CRM built with Laravel
+- [Centre Sportif VIP](https://github.com/othmane-el-merouani/centre-sportif-vip): sports center portal with a Laravel API and React
+- [Gestion d'Inventaire](https://github.com/othmane-el-merouani/gestion-inventaire): shop inventory and sales app in Python
+
+## Contact
+- [LinkedIn](https://www.linkedin.com/in/othmane-el-merouani)
+- othmaneelmerouani@gmail.com
+
+Open to junior roles: remote, hybrid or on-site.
